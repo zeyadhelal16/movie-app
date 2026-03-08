@@ -11,4 +11,5 @@ The main goal of this project is to demonstrate how modern front-end frameworks 
 This project showcases practical React development skills and demonstrates how external movie databases can be integrated into a fully functional and interactive movie discovery platform.
 
 ![image alt](https://github.com/zeyadhelal16/movie-app/blob/7d07bcbac83d269541e985b4a501255876eae728/image/Screenshot%202026-03-08%20113021.png)
+______________________________________________________________________________________________________________________________________________________________
 ![image alt](https://github.com/zeyadhelal16/movie-app/blob/7d07bcbac83d269541e985b4a501255876eae728/image/Screenshot%202026-03-08%20112958.png)
